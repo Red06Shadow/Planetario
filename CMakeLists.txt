@@ -1,0 +1,1 @@
+cmake_minimum_required(VERSION 3.30)set(CMAKE_CXX_STANDARD 17)include_directories(include)project(/*Escribir nombre del projecto aqui*/)add_executable(/*Escribir nombre del projecto aqui*/ src/main.cpp)link_directories(${CMAKE_SOURCE_DIR}/libs)

@@ -1,0 +1,1 @@
+#include <iostream>/** Projecto definido por SG-Projects* Testo de creacion*/using namespace std;//Funcion principalint main(int args, char* argv[]) {//Devolucion de valor 0 o sin erroresreturn 0;}//Fin del archivo
